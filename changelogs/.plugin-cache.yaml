@@ -1,0 +1,42 @@
+objects:
+  role:
+    init:
+      description: initial configuration of Unifi Network Application
+      name: init
+      version_added: 1.0.0
+    install_with_docker:
+      description: installs Unifi Network Application within docker
+      name: install_with_docker
+      version_added: 1.0.0
+plugins:
+  become: {}
+  cache: {}
+  callback: {}
+  cliconf: {}
+  connection: {}
+  filter: {}
+  httpapi: {}
+  inventory: {}
+  lookup: {}
+  module:
+    inform_host:
+      description: override inform_host for device adoption
+      name: inform_host
+      namespace: ""
+      version_added: 1.0.0
+    login:
+      description: create una API session (login)
+      name: login
+      namespace: ""
+      version_added: 1.0.0
+    setup:
+      description: fetch npm API token (login)
+      name: setup
+      namespace: ""
+      version_added: 1.0.0
+  netconf: {}
+  shell: {}
+  strategy: {}
+  test: {}
+  vars: {}
+version: 1.0.0

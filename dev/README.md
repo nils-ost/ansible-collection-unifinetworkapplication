@@ -50,7 +50,7 @@ antsibull-changelog lint
 
 ```
 release_summary: |
-  This is the first proper release of ``nils_ost.unifinetworkapplication`` collection on 2026-04-05.
+  This is the first proper release of ``nils_ost.unifinetworkapplication`` collection on 2026-04-06.
   It's mainly a carryover from other projects with some slight improvements.
 ```
 
