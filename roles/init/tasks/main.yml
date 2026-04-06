@@ -1,5 +1,6 @@
+---
 - name: initial setup
-  una_setup:
+  nils_ost.unifinetworkapplication.setup:
     host: "{{ ansible_host }}"
     port: "{{ una_port }}"
     admin_user: "{{ una_user_name }}"
@@ -14,7 +15,7 @@
   register: init_setup
 
 - name: login to api
-  una_login:
+  nils_ost.unifinetworkapplication.login:
     host: "{{ ansible_host }}"
     port: "{{ una_port }}"
     user: "{{ una_user_email }}"
@@ -23,7 +24,7 @@
   register: una
 
 - name: set inform host location
-  una_inform_host:
+  nils_ost.unifinetworkapplication.inform_host:
     url: "{{ una.url }}"
     session: "{{ una.session }}"
     location: "{{ ansible_host }}"

@@ -32,6 +32,9 @@ just executes initial configuration of Unifi Network Application to bring system
 
 During the initial setup wizard UNA requires the Country to be choosen. In the background this is transmitted as an integer, that comes from a select-box. The content of this selectboy is stored in the variable `una_countrys`. Therefore you just have to reverence this dictionary, by looking up the name of your country and it gives back the corresponding code.
 
+> [!NOTE]
+> The default code `276` is the one for Germany
+
 #### Example
 
 Assuming you are in France
