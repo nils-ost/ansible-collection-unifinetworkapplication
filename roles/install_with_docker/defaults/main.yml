@@ -1,0 +1,5 @@
+---
+una_compose_dir: "/opt/unifinetworkapplication"
+una_auto_upgrade: false
+una_port: 8443
+una_timezone: Europe/Berlin

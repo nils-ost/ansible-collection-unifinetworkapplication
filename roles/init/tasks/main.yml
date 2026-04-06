@@ -1,0 +1,30 @@
+- name: initial setup
+  una_setup:
+    host: "{{ ansible_host }}"
+    port: "{{ una_port }}"
+    admin_user: "{{ una_user_name }}"
+    admin_email: "{{ una_user_email }}"
+    admin_password: "{{ una_user_password }}"
+    network_name: "{{ una_network_name }}"
+    country_code: "{{ una_country }}"
+    timezone: "{{ una_timezone }}"
+    autobackup: False
+    enable_ssh: True
+  delegate_to: localhost
+  register: init_setup
+
+- name: login to api
+  una_login:
+    host: "{{ ansible_host }}"
+    port: "{{ una_port }}"
+    user: "{{ una_user_email }}"
+    password: "{{ una_user_password }}"
+  delegate_to: localhost
+  register: una
+
+- name: set inform host location
+  una_inform_host:
+    url: "{{ una.url }}"
+    session: "{{ una.session }}"
+    location: "{{ ansible_host }}"
+  delegate_to: localhost

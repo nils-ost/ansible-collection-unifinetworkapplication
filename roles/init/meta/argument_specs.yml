@@ -1,0 +1,38 @@
+argument_specs:
+  main:
+    short_description: initial configuration of Unifi Network Application
+    description:
+      - just executes initial configuration of Unifi Network Application to bring system in a working state for manual configuration
+      - requires already running Unifi Network Application (e.g. through role ``install_with_docker``)
+    author:
+      - Nils Ost (@nils-ost)
+    version_added: 1.0.0
+    options:
+      una_user_name:
+        type: "str"
+        required: false
+        default: admin
+      una_user_email:
+        type: "str"
+        required: false
+        default: admin@some.domain
+      una_user_password:
+        type: "str"
+        required: false
+        default: yourSecre1Pas!word
+      una_port:
+        type: "int"
+        required: false
+        default: 8443
+      una_network_name:
+        type: "str"
+        required: false
+        default: default
+      una_country:
+        type: "int"
+        required: false
+        default: 276
+      una_timezone:
+        type: "str"
+        required: false
+        default: Europe/Berlin

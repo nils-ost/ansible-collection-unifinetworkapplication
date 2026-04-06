@@ -42,7 +42,7 @@ Name | Description
 Name | Description
 --- | ---
 [nils_ost.unifinetworkapplication.install_with_docker](https://github.com/nils-ost/ansible-collection-unifinetworkapplication/blob/main/roles/install_with_docker/README.md)|installs Unifi Network Application within docker
-[nils_ost.unifinetworkapplication.configure](https://github.com/nils-ost/ansible-collection-unifinetworkapplication/blob/main/roles/configure/README.md)|configures basic Unifi Network Application features
+[nils_ost.unifinetworkapplication.init](https://github.com/nils-ost/ansible-collection-unifinetworkapplication/blob/main/roles/init/README.md)|initial configuration of Unifi Network Application
 
 ## Using this collection
 

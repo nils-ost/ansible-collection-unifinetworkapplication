@@ -1,0 +1,16 @@
+---
+dependencies: []
+
+galaxy_info:
+  role_name: init
+  author: Nils Ost (@nils-ost)
+  description: initial configuration of Unifi Network Application
+  license: GPL-3.0-or-later
+  min_ansible_version: 2.13.9
+  galaxy_tags:
+    - unifinetworkapplication
+    - unifi
+    - network
+    - application
+    - wifi
+    - accesspoint
